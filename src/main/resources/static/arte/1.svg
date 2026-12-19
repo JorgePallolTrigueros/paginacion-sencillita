@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300">
+  <rect x="0" y="0" width="480" height="300" fill="#fac643"/>
+  <g transform="translate(0 0) scale(1 1)">
+    <g transform="translate(239 149)" fill="#182022"><rect x="-9" width="18" height="131" transform="rotate(0)"/>
+    <rect x="-9" width="18" height="131" transform="rotate(20)"/>
+    <rect x="-9" width="18" height="131" transform="rotate(40)"/>
+    <rect x="-9" width="18" height="131" transform="rotate(60)"/>
+    <rect x="-9" width="18" height="131" transform="rotate(80)"/>
+    <rect x="-9" width="18" height="131" transform="rotate(100)"/>
+    <rect x="-9" width="18" height="131" transform="rotate(120)"/>
+    <rect x="-9" width="18" height="131" transform="rotate(140)"/>
+    <rect x="-9" width="18" height="131" transform="rotate(160)"/>
+    <rect x="-9" width="18" height="131" transform="rotate(180)"/>
+    <rect x="-9" width="18" height="131" transform="rotate(200)"/>
+    <rect x="-9" width="18" height="131" transform="rotate(220)"/>
+    <rect x="-9" width="18" height="131" transform="rotate(240)"/>
+    <rect x="-9" width="18" height="131" transform="rotate(260)"/>
+    <rect x="-9" width="18" height="131" transform="rotate(280)"/>
+    <rect x="-9" width="18" height="131" transform="rotate(300)"/>
+    <rect x="-9" width="18" height="131" transform="rotate(320)"/>
+    <rect x="-9" width="18" height="131" transform="rotate(340)"/></g><circle cx="239" cy="149" r="53" fill="#ec512e"/><circle cx="239" cy="149" r="19" fill="#f7e6cb"/><rect x="0" y="0" width="65" height="300" fill="#ec512e"/><rect x="415" y="0" width="65" height="300" fill="#ec512e"/>
+  </g>
+</svg>

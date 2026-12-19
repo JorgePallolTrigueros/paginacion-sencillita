@@ -1,6 +1,5 @@
 HELP.md
 target/
-!.mvn/wrapper/maven-wrapper.jar
 !**/src/main/**/target/
 !**/src/test/**/target/
 
@@ -31,3 +30,13 @@ build/
 
 ### VS Code ###
 .vscode/
+
+# Artefactos locales y datos privados
+.env
+.env.*
+!.env.example
+*.log
+*.sql
+*.mv.db
+*.trace.db
+/tools-local/

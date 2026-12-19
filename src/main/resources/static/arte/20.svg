@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300">
+  <rect x="0" y="0" width="480" height="300" fill="#ed5736"/>
+  <g transform="translate(480 0) scale(-1 1)">
+    <path fill="#191d22" d="M0 300l120-300v300z"/>
+    <path fill="#f6b750" d="M120 300l120-300v300z"/>
+    <path fill="#edf0dd" d="M240 300l120-300v300z"/>
+    <path fill="#ffd673" d="M360 300l120-300v300z"/><circle cx="240" cy="150" r="99" fill="#f6b750"/><g transform="translate(240 150)" fill="#edf0dd"><rect x="-5" width="10" height="90" transform="rotate(0)"/>
+    <rect x="-5" width="10" height="90" transform="rotate(25.714285714285715)"/>
+    <rect x="-5" width="10" height="90" transform="rotate(51.42857142857143)"/>
+    <rect x="-5" width="10" height="90" transform="rotate(77.14285714285714)"/>
+    <rect x="-5" width="10" height="90" transform="rotate(102.85714285714286)"/>
+    <rect x="-5" width="10" height="90" transform="rotate(128.57142857142858)"/>
+    <rect x="-5" width="10" height="90" transform="rotate(154.28571428571428)"/>
+    <rect x="-5" width="10" height="90" transform="rotate(180)"/>
+    <rect x="-5" width="10" height="90" transform="rotate(205.71428571428572)"/>
+    <rect x="-5" width="10" height="90" transform="rotate(231.42857142857142)"/>
+    <rect x="-5" width="10" height="90" transform="rotate(257.14285714285717)"/>
+    <rect x="-5" width="10" height="90" transform="rotate(282.85714285714283)"/>
+    <rect x="-5" width="10" height="90" transform="rotate(308.57142857142856)"/>
+    <rect x="-5" width="10" height="90" transform="rotate(334.2857142857143)"/></g>
+  </g>
+</svg>
