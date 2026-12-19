@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300">
+  <rect x="0" y="0" width="480" height="300" fill="#edebd4"/>
+  <g transform="translate(0 300) scale(1 -1)">
+    <g transform="translate(239 149)" fill="#176756"><rect x="-7" width="14" height="131" transform="rotate(0)"/>
+    <rect x="-7" width="14" height="131" transform="rotate(13.846153846153847)"/>
+    <rect x="-7" width="14" height="131" transform="rotate(27.692307692307693)"/>
+    <rect x="-7" width="14" height="131" transform="rotate(41.53846153846154)"/>
+    <rect x="-7" width="14" height="131" transform="rotate(55.38461538461539)"/>
+    <rect x="-7" width="14" height="131" transform="rotate(69.23076923076923)"/>
+    <rect x="-7" width="14" height="131" transform="rotate(83.07692307692308)"/>
+    <rect x="-7" width="14" height="131" transform="rotate(96.92307692307692)"/>
+    <rect x="-7" width="14" height="131" transform="rotate(110.76923076923077)"/>
+    <rect x="-7" width="14" height="131" transform="rotate(124.61538461538461)"/>
+    <rect x="-7" width="14" height="131" transform="rotate(138.46153846153845)"/>
+    <rect x="-7" width="14" height="131" transform="rotate(152.30769230769232)"/>
+    <rect x="-7" width="14" height="131" transform="rotate(166.15384615384616)"/>
+    <rect x="-7" width="14" height="131" transform="rotate(180)"/>
+    <rect x="-7" width="14" height="131" transform="rotate(193.84615384615384)"/>
+    <rect x="-7" width="14" height="131" transform="rotate(207.69230769230768)"/>
+    <rect x="-7" width="14" height="131" transform="rotate(221.53846153846155)"/>
+    <rect x="-7" width="14" height="131" transform="rotate(235.3846153846154)"/>
+    <rect x="-7" width="14" height="131" transform="rotate(249.23076923076923)"/>
+    <rect x="-7" width="14" height="131" transform="rotate(263.0769230769231)"/>
+    <rect x="-7" width="14" height="131" transform="rotate(276.9230769230769)"/>
+    <rect x="-7" width="14" height="131" transform="rotate(290.7692307692308)"/>
+    <rect x="-7" width="14" height="131" transform="rotate(304.61538461538464)"/>
+    <rect x="-7" width="14" height="131" transform="rotate(318.46153846153845)"/>
+    <rect x="-7" width="14" height="131" transform="rotate(332.3076923076923)"/>
+    <rect x="-7" width="14" height="131" transform="rotate(346.15384615384613)"/></g><circle cx="239" cy="149" r="53" fill="#a7bd57"/><circle cx="239" cy="149" r="19" fill="#242929"/><rect x="0" y="0" width="65" height="300" fill="#a7bd57"/><rect x="415" y="0" width="65" height="300" fill="#a7bd57"/>
+  </g>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300">
+  <rect x="0" y="0" width="480" height="300" fill="#151d34"/>
+  <g transform="translate(480 300) scale(-1 -1)">
+    <path fill="#c4b8ff" d="M0 0a80 80 0 0 1 0 160zm80 145a80 80 0 0 0 0 160z"/>
+    <path fill="#8056c4" d="M80 0a80 80 0 0 1 0 160zm80 145a80 80 0 0 0 0 160z"/>
+    <path fill="#fff4d9" d="M160 0a80 80 0 0 1 0 160zm80 145a80 80 0 0 0 0 160z"/>
+    <path fill="#c4b8ff" d="M240 0a80 80 0 0 1 0 160zm80 145a80 80 0 0 0 0 160z"/>
+    <path fill="#8056c4" d="M320 0a80 80 0 0 1 0 160zm80 145a80 80 0 0 0 0 160z"/>
+    <path fill="#fff4d9" d="M400 0a80 80 0 0 1 0 160zm80 145a80 80 0 0 0 0 160z"/><circle cx="240" cy="150" r="40" fill="#ff6446"/>
+  </g>
+</svg>
